@@ -58,9 +58,10 @@
 				</div>
                 <div class="flex-group">
                     <button id="calendarmodebutton" type="button" class="primary" onclick="syncTime(1)">时间模式</button>
-					<button id="calendarmodebutton" type="button" class="primary" onclick="syncTime(2)">日历模式</button>
-                    <button id="clockmodebutton" type="button" class="primary" onclick="syncTime(3)">图片模式</button>
-					<button id="clockmodebutton" type="button" class="primary" onclick="syncTime(4)">全屏图片</button>
+					<button id="calendarmodebutton" type="button" class="primary" onclick="syncTime(2)">日历模式1</button>
+					<button id="clockmodebutton" type="button" class="primary" onclick="syncTime(3)">日历模式2</button>
+                    <button id="clockmodebutton" type="button" class="primary" onclick="syncTime(4)">图片模式</button>
+					<button id="clockmodebutton" type="button" class="primary" onclick="syncTime(5)">全屏图片</button>
 					<button id="clearscreenbutton" type="button" class="secondary" onclick="clearScreen()">清除屏幕</button>
 					<button id="calendarmodebutton" type="button" class="primary" onclick="vertcolor()">时间反色</button>
                 </div>
@@ -68,6 +69,12 @@
                     <input type="text" id="cmdTXT" value="">
                     <button id="sendcmdbutton" type="button" class="primary" onclick="sendcmd()">发送命令</button>
                 </div>
+				<div class="flex-container debug" style="width: 100%;">
+					<div class="flex-group" style="width: 100%;">
+						<input type="text" id="cmdCLASS" value="" style="flex: 1; min-width: 0;">
+						<button id="sendclassbutton" type="button" class="primary" onclick="sendclass()">发送课表</button>
+					</div>
+				</div>
             </div>
 			<div id="log"></div>
         </fieldset>
@@ -82,9 +89,10 @@
 					<label for="canvasSize">画布尺寸：</label>
 					<select id="canvasSize" onchange="updateCanvasSize()">                                                                                            
 						<option value="80_22">80x22</option>
-						<option value="208_106" selected>208x106</option>
+						<option value="208_111" selected>208x111</option>
 						<option value="296_128">296x128</option>
-						<option value="56_20">56x20</option>														
+						<option value="144_20">144x20</option>
+						<option value="104_88">104x88</option>														
 					</select>
 				</div>				
 				<div class="flex-group debug">
